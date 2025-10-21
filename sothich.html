@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sở thích</title>
+     <style>
+        body {
+            font-family: "Segoe UI", sans-serif;
+            background: linear-gradient(to right, #ffd8d8, #e9669c);
+            color: #c71d61;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: pink;
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0);
+        }
+
+        h1 {
+            margin: 0;
+            font-size: 28px;
+        }
+
+        main {
+            max-width: 800px;
+            margin: 40px auto;
+            background-color: pink;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 0 10px rgba(199, 93, 93, 0);
+        }
+
+        .hobby-list {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+            gap: 20px;
+        }
+
+        .hobby {
+            width: 230px;
+            background: #f9f9f9;
+            padding: 15px;
+            border-radius: 12px;
+            text-align: center;
+            box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+            transition: 0.3s;
+        }
+
+        .hobby:hover {
+            background-color: #e6e6ff;
+            transform: translateY(-5px);
+        }
+
+        .hobby img {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            margin-bottom: 10px;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 30px;
+        }
+
+        a {
+            text-decoration: none;
+            color: #6c63ff;
+            font-weight: bold;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+     <header>
+        <h1>Sở thích của tôi</h1>
+    </header>
+
+    <main>
+        <div class="hobby-list">
+            <div class="hobby">
+                <img src="images/cute-music-vector-cartoon-sticker_590546_wh860.png" alt="Âm nhạc">
+                <h3>Nghe nhạc</h3>
+                <p>Mình thích nghe nhạc nhẹ và lo-fi để thư giãn sau giờ học.</p>
+            </div>
+
+            <div class="hobby">
+                <img src="images/ve_tranh.png" alt="Vẽ tranh">
+                <h3>Vẽ tranh</h3>
+                <p>Mình hay vẽ tranh để giảm tress.</p>
+            </div>
+
+            <div class="hobby">
+                <img src="images/moc_len.png" alt="Móc len">
+                <h3>Móc len</h3>
+                <p>Mình thích móc len vì điều đó giúp mình học cách kiên nhẫn.</p>
+            </div>
+
+            <div class="hobby">
+                <img src="images/game.png" alt="Chơi game">
+                <h3>Chơi game</h3>
+                <p>Mình thích kết nối với bạn bè qua game để giải tỏa căng thẳng.</p>
+            </div>
+        </div>
+
+        <footer>
+            <p><a href="index.html">← Quay lại trang chủ</a></p>
+        </footer>
+    </main>
+</body>
+</html>
